@@ -15,6 +15,7 @@
 * index on session_token, unique: true
 
 ##shows
+
 | column name     | data type | details                   |
 |-----------------|:---------:|:-------------------------:|
 | id              | integer   | not null, primary key     |
@@ -31,6 +32,7 @@
 * index on genre
 
 ##lists
+
 | column name     | data type | details                      |
 |-----------------|:---------:|:----------------------------:|
 | id              | integer   |not null, primary key         |
