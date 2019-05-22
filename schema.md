@@ -14,7 +14,7 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-##shows
+## shows
 
 | column name     | data type | details                   |
 |-----------------|:---------:|:-------------------------:|
@@ -31,7 +31,7 @@
 * index on title, unique: true
 * index on genre
 
-##lists
+## lists
 
 | column name     | data type | details                      |
 |-----------------|:---------:|:----------------------------:|
