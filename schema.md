@@ -2,7 +2,7 @@
 
 ## users
 | column name     | data type | details                   |
-|-----------------|:---------:|:-------------------------:|
+|-----------------|:---------:|---------------------------|
 | id              | integer   | not null, primary key     |
 | profile         | string    | not null,                 |
 | email           | string    | not null, indexed, unique |
@@ -17,7 +17,7 @@
 ## shows
 
 | column name     | data type | details                   |
-|-----------------|:---------:|:-------------------------:|
+|-----------------|:---------:|---------------------------|
 | id              | integer   | not null, primary key     |
 | title           | string    | not null, indexed, unique |
 | genre           | string    | not null, indexed         |
@@ -34,7 +34,7 @@
 ## lists
 
 | column name     | data type | details                      |
-|-----------------|:---------:|:----------------------------:|
+|-----------------|:---------:|------------------------------|
 | id              | integer   |not null, primary key         |
 | user_id         | integer   |not null, indexed, foreign key|
 | show_id         | integer   |not null, indexed, foreign key|
@@ -45,18 +45,54 @@
 
 ## genres
 | column name     | data type | details                      |
-|-----------------|:---------:|:----------------------------:|
+|-----------------|:---------:|------------------------------|
 | id              | integer   |not null, primary key         |
-| name            | integer   |not null,                     |
+| name            | integer   |not null,  indexed            |
 | created_at      | datetime  |not null                      |
 | updated_at      | datetime  |not null                      |
 
 ## show-genres
 | column name     | data type | details                      |
-|-----------------|:---------:|:----------------------------:|
+|-----------------|:---------:|------------------------------|
 | genre_id        | integer   |not null, indexed, foreign key|
 | show_id         | integer   |not null, indexed, foreign key|
 | created_at      | datetime  |not null                      |
 | updated_at      | datetime  |not null                      |
 * genre_id references genres
 * show_id references shows
+
+# Bonus tables
+
+## actors
+| column name     | data type | details                      |
+|-----------------|:---------:|------------------------------|
+|       id        | integer   |not null, primary key         |
+|name             | string    |not null, indexed             |
+| created_at      | datetime  |not null                      |
+| updated_at      | datetime  |not null                      |
+
+## castings
+| column name     | data type | details                      |
+|-----------------|:---------:|------------------------------|
+|    show_id      | integer   |not null, indexed, foreign key|
+| actor_id        | integer   |not null, indexed, foreign key|
+| created_at      | datetime  |not null                      |
+| updated_at      | datetime  |not null                      |
+* show_id references shows table
+* actor_id references actors table
+
+## episodes
+| column name     | data type | details                      |
+|-----------------|:---------:|------------------------------|
+|       id        | integer   |not null, primary key         |
+| title           | string    |not null,                     |
+| episode_num     | integer   |not null,                     |
+|description      | string    |not null,                     |
+| show_id         | integer   |not null, foreign key         |
+| created_at      | datetime  |not null                      |
+| updated_at      | datetime  |not null                      |
+* show_id references shows table
+* refactor lists table to include current_episode column
+## likes
+
+##profiles
