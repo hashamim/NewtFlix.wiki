@@ -62,6 +62,12 @@
       shows: [1]
     }
   }
+
+  user: {
+    id: 456,
+    profile: 'prison mike',
+    listedShowIds: [1,5,7]
+  }
 }
 
 ~~~~
