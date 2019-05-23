@@ -20,7 +20,7 @@ NewtFlix is a revolutionary subscription based that service that delivers all ne
 ## 5. Search (06/06/2019, 1 day)
 * a search bar will search for videos based on title, genre, and actors
 
-##6. My List (06/07/2019, 1 day)
+## 6. My List (06/07/2019, 1 day)
 * Users will be able to add videos to their list so that they can see them on their landing page when they log in to another session
 
-##7. production README (06/08/2019) 
+## 7. production README (06/08/2019) 
