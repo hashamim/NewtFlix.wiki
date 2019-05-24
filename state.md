@@ -46,6 +46,20 @@
       }
   }
 
+
+  }
+
+  user: {
+    id: 456,
+    profile: 'prison mike',
+    listedShowIds: [1,5,7]
+  }
+}
+
+~~~~
+## Bonus
+~~~~
+{
   actors: {
     1: {
       id: 1,
@@ -62,13 +76,16 @@
       name: 'Todd',
       shows: [1]
     }
-  }
 
-  user: {
-    id: 456,
-    profile: 'prison mike',
-    listedShowIds: [1,5,7]
+  episodes: {
+    id: 13,
+    title: 'the vanishing of will byers'
+    episodeNum: 1
+    description: 'Will byers' friends and family begin the search for the missing as strange things begin to happen in their small town'
+    showId: 2
   }
 }
-
 ~~~~
+### episodes
+* add episodeIds array to shows objects
+* add currentEpisodeid to user myList
