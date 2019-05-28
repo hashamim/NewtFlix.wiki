@@ -20,17 +20,15 @@
 |-----------------|:---------:|---------------------------|
 | id              | integer   | not null, primary key     |
 | title           | string    | not null, indexed, unique |
-| genre           | string    | not null, indexed         |
 | year            | integer   | not null                  |
 | maturity rating | string    | not null                  |
 | description     | string    | not null                  |
-| title_card_url  | string    | not null                  |
-| video_url       | string    | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 * index on title, unique: true
 * index on genre
-
+* activeStorage for video
+* activeStorage for thumbnail
 ## lists
 
 | column name     | data type | details                      |
