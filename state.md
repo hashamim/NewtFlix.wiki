@@ -2,6 +2,11 @@
 {
   entities: {
 
+    user: {
+      id: 456,
+      profile: 'prison mike',
+      listedShowIds: [1,5,7]
+    }
     shows: {
       1: {
         id: 1,
@@ -49,10 +54,8 @@
 
   }
 
-  user: {
+  session: {
     id: 456,
-    profile: 'prison mike',
-    listedShowIds: [1,5,7]
   }
 }
 
