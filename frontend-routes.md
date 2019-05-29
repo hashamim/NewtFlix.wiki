@@ -18,3 +18,5 @@ Root Renders App
   * lists all shows in user list
 * "/search?q=[query_string]
   * shows all shows matching query in query_string
+
+*** Note: the added signup routes are purely an attempt to replicate the actual routes of the Netflix website and are bonus for the project *** 
