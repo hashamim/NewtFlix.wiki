@@ -7,7 +7,7 @@ Root Renders App
   * signup "/signup"
     * planform "signup/planform"
       * registration "signup/planform/registration"
-        *regform "signup/planform/registration/regform"
+      *regform "signup/planform/registration/regform"
 
 ### Main Content routes
 * "/browse"
