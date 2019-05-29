@@ -1,13 +1,13 @@
 Root Renders App
 * App 
-  * Browse "/browse"
+  * Browse: "/browse"
     * NavBar
     * (main content here)
-  * login "/login"
-  * signup "/signup"
-    * planform "signup/planform"
-      * registration "signup/planform/registration"
-        * regform "signup/planform/registration/regform"
+  * login: "/login"
+  * signup: "/signup"
+    * planform: "signup/planform"
+      * registration: "signup/planform/registration"
+        * regform: "signup/planform/registration/regform"
 
 ### Main Content routes
 * "/browse"
