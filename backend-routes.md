@@ -16,3 +16,8 @@
  * GET /api/genres - fetch all relevant genres and the shows in that genre as well as the actors in those shows
 ### query
  * GET /api/query - fetch all relevant shows that match query (partial match on show, genre, or actor)
+
+### List
+ * GET /api/list - fetch all shows on list for certain user
+ * POST /api/list/:showid - add show to user list
+ * DELETE /api/list/:showid - remove show from user list
