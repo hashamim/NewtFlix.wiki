@@ -15,7 +15,7 @@
 ### genres
  * GET /api/genres - fetch all relevant genres and the shows in that genre as well as the actors in those shows
 ### query
- * GET /api/query - fetch all relevant shows that match query (partial match on show, genre, or actor)
+ * GET /api/query - fetch all relevant shows that match search query (partial match on show, genre, or actor)
 
 ### List
  * GET /api/list - fetch all shows on list for certain user
