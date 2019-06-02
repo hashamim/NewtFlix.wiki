@@ -15,7 +15,7 @@
         maturityRating: 'TV_MA',
         description: 'Bojack Horseman, a washed up movie star, navigates life as an alcoholic talking horse',
         title_card_url: 'imageurlhere.png',
-        video_url: 'videourlhere.mov',
+        video_url: 'videourlhere.mp4',
         actor_ids: [1,3],
         genre_ids: [1,2],
       }
@@ -26,7 +26,7 @@
         maturityRating: 'TV_14',
         description: 'Children do things they should really leave to the adults, also everyone hates that barb died even though she sucked',
         title_card_url: 'imageurlhere.png',
-        video_url: 'videourlhere.mov',
+        video_url: 'videourlhere.mp4',
         actor_ids: [2],
         genre_ids: [1,3]
       }
