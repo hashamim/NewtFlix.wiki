@@ -12,6 +12,8 @@ Root Renders App
 ### Main Content routes
 * "/browse"
   * splash page, shows various genres rows as well as a half screen trailer
+* "/watch/:show_id"
+  * fullscreen video player for show with id: :show_id
 * "/browse/genre/:genreId"
   * lists all shows pertaining to genre with :genreId
 * "/browse/my-list"
